@@ -2,7 +2,7 @@ The back-jo-project is an API to connect the web application 'Billetterie Offici
 
 This API use nestJs 10 (for know prerequisites go to README.md).
 
-This API handle data like events, offers, orders and tickets. 
+This API handle data like events, offers, orders and tickets. Allows to Create, Read, Update and Delete data.
 
 # Architectural
 
