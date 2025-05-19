@@ -35,4 +35,5 @@ There are 2 guards: The auth-guard validate the token and refuse access if it is
 
 * Currently the mail is send with the sandbox of mailtrap, implementation of real SMTP is expected.
 * Development of more unit test,
+* Implementation of swagger,
 * Implementation of CORS and CSP for more security.
