@@ -43,6 +43,6 @@ See for more information to EC2 : https://docs.aws.amazon.com/AWSEC2/latest/User
 
 * Currently the mail is send with the sandbox of mailtrap, implementation of real SMTP is expected.
 * Development of more unit test,
-* Implementation of swagger,
+* Implementation of swagger (work in progress on branch feature/swagger),
 * Implementation of CORS and CSP for more security,
 * Implementation of Caddy or second origin in Cloudfront for HTTPS connection.
