@@ -28,8 +28,12 @@ There are 2 guards: The auth-guard validate the token and refuse access if it is
 * Implementation of ParseFilePipe to check the type and the size of the uploaded files.
   
 
-
 # Deployment
+
+* This API is deploy on EC2 instance on AWS. After launch instance, I install node and git. I clone my repository github. In folder, I install npm. After, I run the commande : npm run build to build the API.
+* To start server even if the terminal is closed, I use PM2 and run the command : pm2 start dist/main.js
+* The API use Secret Manager to retrieve all environment variable.
+* If any error, check the security group or AMI role.
 
 # Futur developments
 
@@ -37,4 +41,4 @@ There are 2 guards: The auth-guard validate the token and refuse access if it is
 * Development of more unit test,
 * Implementation of swagger,
 * Implementation of CORS and CSP for more security,
-* Implementation of Caddy for HTTPS connection.
+* Implementation of Caddy or second origin in Cloudfront for HTTPS connection.
