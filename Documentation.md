@@ -8,8 +8,7 @@ This API handle data like events, offers, orders and tickets. Allows to Create, 
 
 ## The route of an HTTP request:
 
-!image
-Request receive from front -> main.ts -> module -> guards -> controller -> service -> back to the front
+![Capture d’écran 2025-05-23 à 16 30 51](https://github.com/user-attachments/assets/7780e0fb-5cf1-42fe-8490-9fca644d6701)
 
 Note:
 * The services communicate with database with TypeOrm queries which use entities and repository.
@@ -35,6 +34,10 @@ There are 2 guards: The auth-guard validate the token and refuse access if it is
 * To start server even if the terminal is closed, I use PM2 and run the command : pm2 start dist/main.js
 * The API use Secret Manager to retrieve all environment variable.
 * If any error, check the security group or AMI role.
+
+![Capture d’écran 2025-05-23 à 16 33 33](https://github.com/user-attachments/assets/3343088f-5769-430a-be28-b962edc0f793)
+
+See for more information to EC2 : https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html
 
 # Futur developments
 
