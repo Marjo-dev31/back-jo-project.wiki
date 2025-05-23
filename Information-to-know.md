@@ -8,6 +8,7 @@ This API handle data like events, offers, orders and tickets. Allows to Create, 
 
 ## The route of an HTTP request:
 
+!image
 Request receive from front -> main.ts -> module -> guards -> controller -> service -> back to the front
 
 Note:
