@@ -46,3 +46,4 @@ See for more information to EC2 : https://docs.aws.amazon.com/AWSEC2/latest/User
 * Implementation of swagger (work in progress on branch feature/swagger),
 * Implementation of CORS and CSP for more security,
 * Implementation of second origin in Cloudfront for HTTPS connection (work in progress on AWS).
+* Implemetation of CI/CD (work in progress with GitHub Action and service AWS ECR) 
