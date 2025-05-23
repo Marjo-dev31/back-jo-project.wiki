@@ -8,10 +8,10 @@ This API handle data like events, offers, orders and tickets. Allows to Create, 
 
 ## The route of an HTTP request:
 
-Request receive from front -> module -> guards -> controller -> service -> back to the front
+Request receive from front -> main.ts -> module -> guards -> controller -> service -> back to the front
 
 Note:
-* The services communicate with database with TypeOrm queryies which use entities and repository.
+* The services communicate with database with TypeOrm queries which use entities and repository.
 
 ## The guards
 There are 2 guards: The auth-guard validate the token and refuse access if it is expired; the role-guard check if the user is an administrator and if he is allow to make action.
@@ -19,7 +19,7 @@ There are 2 guards: The auth-guard validate the token and refuse access if it is
 
 # Security
 
-* TypeOrm prevent SQL injection beacause the frameworks treat the value as prepared statements
+* TypeOrm prevent SQL injection because the framework treat the value as prepared statements
 * In entities, constraints exists like on delete set null and avoid to delete data accidentally
 * Implementation of bcrypt to hash password before save in database with saltround of 10,
 * Implementation of JWT to provide an access token at the login and check the validity when it is necessary, the token expire in 3h,
